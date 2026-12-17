@@ -4,13 +4,14 @@
 
 *Restoring Rendeli in 3D: No. 9 Rendeli, Hangzhou, my grandmother's house, rebuilt from photographs.*
 
-**现状（2026-12-17）**：刚建仓库。照片已收齐，放在本地。下一步是一张张看能复原到什么程度（外观、布局、室内），再定做法。
+**现状（2026-12-17）**：照片已收齐（本地），按手绘草图、口述和老照片画好一楼、二楼平面图（`design/仁德里9号平面图.html`）。尺寸是估的。下一步按平面图建 3D 模型。
 
 ## 目录
 
 | 路径 | 内容 |
 |------|------|
 | `仁德里照片/` | 原始照片，只在本地，不进 GitHub（`.gitignore`） |
+| `design/仁德里9号平面图.html` | 一楼、二楼平面图（上南下北，40px = 1m），建模的依据 |
 | `pictures/` | 要放进仓库的照片（挑选、裁剪、标注过的），文件名见下面的编号规则 |
 | `CHANGELOG.md` | 改动记录 |
 | `CLAUDE.md` | 给 Claude Code 的说明 |
