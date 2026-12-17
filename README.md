@@ -4,6 +4,8 @@
 
 *Restoring Rendeli in 3D: No. 9 Rendeli, Hangzhou, my grandmother's house, rebuilt from photographs.*
 
+**平面图：[仁德里9号平面图.html](<design/仁德里9号平面图.html>)**（下载后用浏览器打开，见下面「打开平面图」）
+
 **现状（2026-12-17）**：照片已收齐（本地），按手绘草图、口述和老照片画好一楼、二楼平面图（`design/仁德里9号平面图.html`）。尺寸是估的，结构是粗的，建 3D 时再细调。3D 还没开始做。
 
 ## 目录
@@ -20,7 +22,7 @@
 
 平面图是一个单独的 HTML 文件，不用装任何东西，用浏览器打开就行：
 
-- 在 Finder 里双击 `design/仁德里9号平面图.html`；
+- 在 Finder 里双击 [design/仁德里9号平面图.html](<design/仁德里9号平面图.html>)；
 - 或者在终端里，进到仓库目录后运行 `open design/仁德里9号平面图.html`。
 
 左边是一楼，右边是二楼。上南下北，1 格 = 1 米。红色是门，蓝色是窗，虚线是推测。
