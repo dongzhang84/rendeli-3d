@@ -73,7 +73,6 @@ svg text{font-family:'PingFang SC',sans-serif}
   <rect x="150" y="434" width="36" height="12"/>   <!-- 餐厅↔中后房 -->
   <rect x="298" y="298" width="12" height="40"/>   <!-- 餐厅↔西前房 -->
   <rect x="298" y="558" width="12" height="36"/>   <!-- 中后房↔西后房 -->
-  <rect x="368" y="594" width="68" height="12"/>   <!-- 西后房↔厨房 -->
   <rect x="138" y="520" width="12" height="40"/>   <!-- 后房↔中后房 -->
  </g>
  <!-- 窗 -->
@@ -107,6 +106,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <g transform="translate(470,10)"><polygon points="0,18 7,-4 0,0 -7,-4" fill="#2a2520"/><text x="0" y="-12" text-anchor="middle" font-size="11">南</text><text x="0" y="36" text-anchor="middle" font-size="11">北↓</text></g>
  <text x="-50" y="380" font-size="12" fill="#7a7065" transform="rotate(-90 -50 380)">东</text>
  <text x="492" y="380" font-size="12" fill="#7a7065" transform="rotate(90 460 380)">西</text>
+ <rect x="382" y="594" width="40" height="12" fill="#c0392b"/>  <!-- 西后房↔厨房，最后画，不被厨房盖住 -->
 </svg></div>
 <div class="box"><div style="font-size:15px;font-weight:600;margin:4px 6px 6px">二楼</div>
 <svg width="600" height="920" viewBox="-70 -60 600 920">
@@ -144,8 +144,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <text x="324" y="500" text-anchor="middle" font-size="9" fill="#7a7065">楼梯口</text>
  <text x="398" y="522" text-anchor="middle" font-size="10" fill="#7a7065">开门去北阳台</text>
  <rect x="186" y="274" width="60" height="12" fill="#c0392b"/>
- <rect x="368" y="594" width="68" height="12" fill="#c0392b"/>
-  <!-- 二楼门窗 -->
+   <!-- 二楼门窗 -->
  <line x1="0" y1="280" x2="0" y2="600" stroke="#2a2520" stroke-width="7"/><text x="-14" y="430" font-size="11" fill="#7a7065" text-anchor="middle" transform="rotate(-90 -14 430)">东墙：隔壁人家，不开窗</text>
  <g fill="#c0392b">    <!-- 二楼的门：和一楼同一位置 -->
   <rect x="138" y="298" width="12" height="40"/>   <!-- 二楼卧房↔二楼正厅 -->
@@ -176,6 +175,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <text x="144" y="642" text-anchor="middle" font-size="10" fill="#3a332c">一楼高度搭了铁皮雨棚（25872）</text>
  <!-- 厕所屋顶 -->
  
+ <rect x="382" y="594" width="40" height="12" fill="#c0392b"/>  <!-- 二楼西后房↔北阳台 -->
 </svg></div>
 </div>
 <div class="notes">
