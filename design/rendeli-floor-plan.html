@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>仁德里 9 号 平面 v1</title>
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>仁德里 9 号 平面 v1</title>
 <style>
 body{margin:0;background:#f6f2ea;font-family:'PingFang SC',sans-serif;color:#2a2520}
 .wrap{max-width:1500px;margin:0 auto;padding:24px;display:flex;gap:26px;flex-wrap:wrap}
@@ -9,6 +9,19 @@ h1{font-size:21px;margin:0 0 4px;width:100%} .sub{font-size:13px;color:#7a7065;w
 .notes{flex:1;min-width:300px;font-size:13.5px;line-height:1.85;color:#3a332c}
 .notes h3{font-size:14px;margin:6px 0 2px}
 svg text{font-family:'PingFang SC',sans-serif}
+@media (max-width:900px){
+ .wrap{padding:12px;gap:14px}
+ .plans{flex-direction:column;gap:14px}
+ .box{padding:6px}
+ .box svg{width:100%;height:auto;display:block}
+ h1{font-size:19px} .sub{font-size:14px}
+ .notes{min-width:0;font-size:15px}
+ .notes h3{font-size:16px}
+ svg text[font-size="9"],svg text[font-size="10"]{font-size:11.5px}
+ svg text[font-size="11"],svg text[font-size="12"]{font-size:13px}
+ svg text[font-size="14"],svg text[font-size="15"],svg text[font-size="16"]{font-size:19px}
+ svg text[font-size="18"]{font-size:22px}
+}
 </style></head><body><div class="wrap">
 <h1>仁德里 9 号　平面 v1：一楼、二楼（按你的手绘草图、口述和老照片）</h1>
 <div class="sub">和你的草图同一个方向：上南下北。比例 1 格 = 1 米，尺寸是估的。红色＝门，蓝色＝窗，虚线＝推测，「？」＝待确认。</div>
@@ -61,11 +74,11 @@ svg text{font-family:'PingFang SC',sans-serif}
  <text x="72" y="515" text-anchor="middle" font-size="16" font-weight="600">后房</text>
  
  <rect x="190" y="442" width="112" height="36" fill="none" stroke="#2a2520" stroke-dasharray="4 3"/>
- <text x="246" y="492" text-anchor="middle" font-size="9" fill="#7a7065">楼梯口（头顶是二楼楼梯）</text>
+ <text x="246" y="492" text-anchor="middle" font-size="9" fill="#7a7065">楼梯口（上有楼梯）</text>
  <text x="216" y="515" text-anchor="middle" font-size="15" font-weight="600">中后房</text>
  <rect x="306" y="442" width="36" height="112" fill="url(#treadh)" stroke="#2a2520" stroke-width="1.5"/>
  <text x="398" y="515" text-anchor="middle" font-size="16" font-weight="600">西后房</text>
- <text x="398" y="533" text-anchor="middle" font-size="10" fill="#7a7065">左边楼梯贴东墙</text><text x="398" y="547" text-anchor="middle" font-size="10" fill="#7a7065">南北向（B01、B02）</text>
+ <text x="398" y="533" text-anchor="middle" font-size="10" fill="#7a7065">楼梯贴东墙</text><text x="398" y="547" text-anchor="middle" font-size="10" fill="#7a7065">（B01、B02）</text>
  <!-- 门 -->
  <g fill="#c0392b">
   <rect x="186" y="274" width="60" height="12"/>   <!-- 餐厅→外廊 双开门 -->
@@ -97,7 +110,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <!-- 厨房 -->
  <rect x="328" y="600" width="120" height="160" fill="#fbf7ef" stroke="#2a2520" stroke-width="3"/>
  <text x="388" y="670" text-anchor="middle" font-size="16" font-weight="600">厨房</text>
- <text x="388" y="688" text-anchor="middle" font-size="10" fill="#7a7065">后加的，约 3.0m × 4m</text>
+ <text x="388" y="688" text-anchor="middle" font-size="10" fill="#7a7065">后加，约 3m × 4m</text>
  <rect x="444" y="650" width="8" height="50" fill="#4a7fb0"/>
  <rect x="324" y="640" width="8" height="48" fill="#4a7fb0"/><rect x="322" y="700" width="12" height="34" fill="#c0392b"/><text x="388" y="720" text-anchor="middle" font-size="10" fill="#7a7065">白瓷砖墙裙（C01）</text>
  <path d="M328 760 H448" stroke="#2a2520" stroke-width="6"/>
@@ -146,7 +159,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <rect x="190" y="442" width="112" height="36" fill="url(#tread)" stroke="#2a2520" stroke-width="1.5"/>
  <text x="216" y="520" text-anchor="middle" font-size="14">二楼楼梯间</text>
   <rect x="306" y="442" width="36" height="112" fill="none" stroke="#2a2520" stroke-dasharray="4 3"/>
- <text x="398" y="505" text-anchor="middle" font-size="14">二楼西后房</text>
+ <text x="398" y="505" text-anchor="middle" font-size="13">二楼西后房</text>
  <text x="324" y="500" text-anchor="middle" font-size="9" fill="#7a7065">楼梯口</text>
  <text x="398" y="522" text-anchor="middle" font-size="10" fill="#7a7065">开门去北阳台</text>
  <rect x="186" y="274" width="60" height="12" fill="#c0392b"/>
