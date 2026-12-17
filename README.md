@@ -2,7 +2,7 @@
 
 把杭州仁德里 9 号，外婆家，复原成 3D 模型。
 
-**私有仓库。** 照片里可能有家人和现在的住户，挑好能公开的照片之前不要公开。
+*Restoring Rendeli in 3D: No. 9 Rendeli, Hangzhou, my grandmother's house, rebuilt from photographs.*
 
 **现状（2026-12-17）**：刚建仓库。下一步是把照片放进 `pictures/`，一张张看能复原到什么程度（外观、布局、室内），再定做法。
 
