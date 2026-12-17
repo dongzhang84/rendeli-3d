@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+- 平面图文件改成英文名 `design/rendeli-floor-plan.html`，网页链接变短（中文文件名在网址里是一长串编码）。
 - 删掉空的 `pictures/`（照片只留本地）；开 GitHub Pages，README 加平面图网页链接。
 - README：顶部加平面图 HTML 的链接；加「打开平面图」一节，照片命名改成现行规则；新建 `design/README.md`，列出全部照片和手绘草图（只列文件名，不放图）。
 
