@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Plan: 东书房, 餐厅, 西书房 (and the 2F names above them) now sit exactly at the room centre on one line; the small notes go below.
+
 - Plan: front-row room labels moved to the vertical centre of the rooms (the row was deepened earlier but the labels stayed put).
 
 - Plan: rooms renamed: 书房 → 东书房, 西前房 → 西书房, 二楼西前房 → 二楼西卧房.
