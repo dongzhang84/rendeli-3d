@@ -34,7 +34,7 @@ svg text{font-family:'PingFang SC',sans-serif}
   <pattern id="tread" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0V10" stroke="#8a7d6c" stroke-width="1.4"/></pattern>
  </defs>
  <rect x="-20" y="-20" width="492" height="808" fill="url(#grid)"/>
- <!-- 40px = 1m。x: 东(左) → 西(右)。书房列 0-144(3.6m)，餐厅列 144-304(4.0m)，西列 304-448(3.6m)；前排 280-456(4.4m)，后排 456-608(3.8m) -->
+ <!-- 40px = 1m。x: 东(左) → 西(右)。东书房列 0-144(3.6m)，餐厅列 144-304(4.0m)，西列 304-448(3.6m)；前排 280-456(4.4m)，后排 456-608(3.8m) -->
  <!-- 院子 y 0-220 -->
  <rect x="0" y="0" width="352" height="220" fill="#efe8da"/>
  <text x="160" y="110" text-anchor="middle" font-size="18" font-weight="600" fill="#5a5249">院子（前天井）</text>
@@ -65,10 +65,10 @@ svg text{font-family:'PingFang SC',sans-serif}
  <line x1="144" y1="280" x2="144" y2="608" stroke="#2a2520" stroke-width="2.5"/>
  <line x1="304" y1="280" x2="304" y2="608" stroke="#2a2520" stroke-width="2.5"/>
  <line x1="0" y1="456" x2="448" y2="456" stroke="#2a2520" stroke-width="2.5"/>
- <text x="72" y="355" text-anchor="middle" font-size="16" font-weight="600">书房</text>
+ <text x="72" y="355" text-anchor="middle" font-size="16" font-weight="600">东书房</text>
  <text x="216" y="345" text-anchor="middle" font-size="16" font-weight="600">餐厅</text>
  <text x="216" y="363" text-anchor="middle" font-size="10" fill="#7a7065">（照片里的堂屋，B04）</text>
- <text x="376" y="355" text-anchor="middle" font-size="16" font-weight="600">西前房</text>
+ <text x="376" y="355" text-anchor="middle" font-size="16" font-weight="600">西书房</text>
  <line x1="0" y1="280" x2="0" y2="608" stroke="#2a2520" stroke-width="7"/><text x="-14" y="430" font-size="11" fill="#7a7065" text-anchor="middle" transform="rotate(-90 -14 430)">东墙：隔壁人家，不开窗</text>
  <!-- 后排三间 y 440-580 -->
  <text x="72" y="531" text-anchor="middle" font-size="16" font-weight="600">后房</text>
@@ -82,17 +82,17 @@ svg text{font-family:'PingFang SC',sans-serif}
  <!-- 门 -->
  <g fill="#c0392b">
   <rect x="186" y="274" width="60" height="12"/>   <!-- 餐厅→外廊 双开门 -->
-  <rect x="138" y="298" width="12" height="40"/>   <!-- 书房↔餐厅 -->
+  <rect x="138" y="298" width="12" height="40"/>   <!-- 东书房↔餐厅 -->
   <rect x="150" y="450" width="36" height="12"/>   <!-- 餐厅↔中后房 -->
-  <rect x="298" y="298" width="12" height="40"/>   <!-- 餐厅↔西前房 -->
+  <rect x="298" y="298" width="12" height="40"/>   <!-- 餐厅↔西书房 -->
   <rect x="298" y="560" width="12" height="40"/>   <!-- 中后房↔西后房 -->
   <rect x="138" y="536" width="12" height="40"/>   <!-- 后房↔中后房 -->
  </g>
  <!-- 窗 -->
  <g fill="#4a7fb0">
-  <rect x="40" y="276" width="64" height="8"/>     <!-- 书房朝院子 -->
-  <rect x="444" y="320" width="8" height="60"/>    <!-- 西前房西窗 -->
-  <rect x="334" y="276" width="84" height="8"/>    <!-- 西前房朝南 -->
+  <rect x="40" y="276" width="64" height="8"/>     <!-- 东书房朝院子 -->
+  <rect x="444" y="320" width="8" height="60"/>    <!-- 西书房西窗 -->
+  <rect x="334" y="276" width="84" height="8"/>    <!-- 西书房朝南 -->
   <rect x="444" y="496" width="8" height="50"/>    <!-- 西后房西窗 -->
   <rect x="40" y="604" width="64" height="8"/>     <!-- 后房朝后天井 -->
  </g>
@@ -154,7 +154,7 @@ svg text{font-family:'PingFang SC',sans-serif}
  <text x="72" y="355" text-anchor="middle" font-size="14">二楼卧房</text>
  <text x="216" y="345" text-anchor="middle" font-size="14">二楼正厅</text>
  <text x="216" y="363" text-anchor="middle" font-size="10" fill="#7a7065">落地门对南阳台（A04）</text>
- <text x="376" y="355" text-anchor="middle" font-size="14">二楼西前房</text>
+ <text x="376" y="355" text-anchor="middle" font-size="14">二楼西卧房</text>
  <text x="72" y="531" text-anchor="middle" font-size="14">二楼后房</text>
  <rect x="206" y="458" width="96" height="36" fill="url(#tread)" stroke="#2a2520" stroke-width="1.5"/>
  <text x="216" y="536" text-anchor="middle" font-size="14">二楼楼梯间</text>
@@ -168,14 +168,14 @@ svg text{font-family:'PingFang SC',sans-serif}
  <g fill="#c0392b">    <!-- 二楼的门：和一楼同一位置 -->
   <rect x="138" y="298" width="12" height="40"/>   <!-- 二楼卧房↔二楼正厅 -->
   <rect x="150" y="450" width="36" height="12"/>   <!-- 二楼正厅↔楼梯间 -->
-  <rect x="298" y="298" width="12" height="40"/>   <!-- 二楼正厅↔二楼西前房 -->
-  <rect x="314" y="450" width="40" height="12"/>   <!-- 二楼西前房↔二楼西后房 -->
+  <rect x="298" y="298" width="12" height="40"/>   <!-- 二楼正厅↔二楼西卧房 -->
+  <rect x="314" y="450" width="40" height="12"/>   <!-- 二楼西卧房↔二楼西后房 -->
   <rect x="138" y="536" width="12" height="40"/>   <!-- 楼梯间↔二楼后房 -->
  </g>
  <g fill="#4a7fb0">  <!-- 二楼的窗：和一楼同一位置 -->
   <rect x="40" y="276" width="64" height="8"/>     <!-- 二楼卧房朝南 -->
-  <rect x="334" y="276" width="84" height="8"/>    <!-- 二楼西前房朝南 -->
-  <rect x="444" y="320" width="8" height="60"/>    <!-- 二楼西前房西窗 -->
+  <rect x="334" y="276" width="84" height="8"/>    <!-- 二楼西卧房朝南 -->
+  <rect x="444" y="320" width="8" height="60"/>    <!-- 二楼西卧房西窗 -->
   <rect x="444" y="496" width="8" height="50"/>    <!-- 二楼西后房西窗 -->
   <rect x="40" y="604" width="64" height="8"/>     <!-- 二楼后房朝北 -->
   <rect x="186" y="604" width="80" height="8"/>    <!-- 二楼楼梯间朝北 -->
@@ -201,7 +201,7 @@ svg text{font-family:'PingFang SC',sans-serif}
 </div>
 <div class="notes">
 <h3>和老照片对上的地方</h3>
-· 站在院子里朝北看主楼：餐厅（堂屋）双开门在中间，<b>右手边</b>是书房的大格子窗（A01），左手边是厢房。你画的上南下北，书房在东边，正好对上。<br>
+· 站在院子里朝北看主楼：餐厅（堂屋）双开门在中间，<b>右手边</b>是东书房的大格子窗（A01），左手边是厢房。你画的上南下北，东书房在东边，正好对上。<br>
 · 梧桐和竹坛在院子东南角，照片里大树、竹子都在主楼的右边（A02、A01、A05）。<br>
 · 厢房两层、在西边：照片里二楼南阳台在左边拐直角（A04）。<br>
 · 从二楼正厅门口看出去那栋外面钉木板的楼、那道靠墙的楼梯（A09、A08、A07），就是<b>厢房和上厢房的单跑楼梯</b>，楼梯和厢房一样长，下面是杂物间。A02、A04 是站在这道楼梯的平台上拍的。<br>
@@ -209,8 +209,8 @@ svg text{font-family:'PingFang SC',sans-serif}
 · 砖花格栏杆的平台是<b>北阳台</b>（C02、C03、C04），L 形：从二楼西后房出去，西边盖厨房顶，北边一整条盖到东头的厕所顶；贴着主楼北墙的那条天井没盖住，一楼高度搭了铁皮雨棚。<br>
 <h3>尺寸（估）</h3>
 · 西墙外是仁德里（宽度是估的）。大门朝南，门外是一条东西向的小泥路（小弄堂），往西通到仁德里（宽度是估的）。<br>
-· 书房、后房东墙外是隔壁人家，东墙一律不开窗。<br>
-· 主楼三开间，东西约 11.2m（3.6 + 4.0 + 3.6，书房和西前房一样宽）；前后两排，南北约 8.2m（前排 4.4 + 后排 3.8，前排比后排大一点）；前面加 1.5m 外廊。<br>
+· 东书房、后房东墙外是隔壁人家，东墙一律不开窗。<br>
+· 主楼三开间，东西约 11.2m（3.6 + 4.0 + 3.6，东书房和西书房一样宽）；前后两排，南北约 8.2m（前排 4.4 + 后排 3.8，前排比后排大一点）；前面加 1.5m 外廊。<br>
 · 院子约 8.8m × 5.5m（含楼梯）；厢房约 2.4m × 5.5m；厨房约 3.0m × 4m，比西后房窄（西墙和主楼西墙齐平）；后天井按你说的画小了，约 4m 深。<br>
 · 两道楼梯（一楼西后房、二楼楼梯间）一样大：宽约 0.9m、长约 2.4m（按 B01、B02 估的）。为放下楼梯和门，中间一列从 3.6m 加宽到 4.0m，后排从 3.5m 加深到 4.0m。<br>
 </div>
