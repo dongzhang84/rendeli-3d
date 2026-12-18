@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Plan: front-row room labels moved to the vertical centre of the rooms (the row was deepened earlier but the labels stayed put).
+
 - Plan: rooms renamed: 书房 → 东书房, 西前房 → 西书房, 二楼西前房 → 二楼西卧房.
 
 - 平面图：二楼「外走廊」改名「南阳台」；照片 A04 跟着改名。
